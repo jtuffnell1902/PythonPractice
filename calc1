@@ -1,0 +1,23 @@
+# my goal is to learn to create functions by coding different skills and processes in calculus
+def addition(a, b):
+    """addition"""
+    print(a+b)
+
+
+def subtraction(a, b):
+    """subtraction"""
+    print(a-b)
+
+
+def abs_value(a, b):
+    """finds absolute value of subtraction"""
+    if a > b:
+        print(a-b)
+    if b > a:
+        print(b-a)
+
+
+abs_value(12, 76)
+
+
+def graph(function):
