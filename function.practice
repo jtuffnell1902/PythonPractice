@@ -1,0 +1,60 @@
+# my goal is to learn to create functions by coding different skills and processes in calculus
+def addition(a, b):
+    """addition"""
+    print(a+b)
+
+
+def subtraction(a, b):
+    """subtraction"""
+    print(a-b)
+
+
+def abs_value(a, b):
+    """finds absolute value of subtraction"""
+    if a > b:
+        print(a-b)
+    if b > a:
+        print(b-a)
+
+
+abs_value(12, 76)
+
+
+# Practice Problem: Write a Python function that accepts two integer numbers.
+# If the product of the two numbers is less than or equal to 1000,
+# return their product; otherwise, return their sum.
+def less(a, b):
+    """ if product less than 1000, return product, otherwise return sum"""
+    if (a*b) <= 1000:
+        print(a*b)
+    else:
+        print(a+b)
+
+
+less(12, 30)
+less(104, 105)
+
+# Practice Problem: Iterate through the first 10 numbers (0–9). In each iteration,
+# print the current number, the previous number, and their sum. (removing negatives)
+for i in range(0, 10):
+    print("The current number is:", i)
+    if i > 0:
+        print("The previous number is:", i-1)
+        print("Their sum is:", i+(i-1))
+
+# Practice Problem: Display only those characters which are present
+# at an even index number in given string. (PYnative problem)
+
+# for word in range(start=0, stop=len(s)-1, step=2):
+
+    # solution:
+word = "pynative"
+print("Original String is ", word)
+
+# Method: Using list slicing
+# format: [start:stop:step]
+even_chars = word[0::2]
+
+print("Printing only even index chars")
+for char in even_chars:
+    print(char)
