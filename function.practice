@@ -58,3 +58,36 @@ even_chars = word[0::2]
 print("Printing only even index chars")
 for char in even_chars:
     print(char)
+
+# Exercise 4. String Slicing and Substring Removal
+# Practice Problem: Write a function to remove characters
+# from a string starting from index 0 up to n and return a new string.
+
+# their solution
+
+
+def remove_chars(word, n):
+    """ remove all letters before n"""
+    print("Original string:", word)
+    res = word[n:]  # python knows [] is the indice of letters in a word
+    return res
+
+
+print(remove_chars("birthday", 3))
+print(remove_chars("lollipop", 7))
+
+# Exercise 5. Variable Swapping (The In-Place Method)
+# Practice Problem: Write a program to swap the values
+# of two variables, a and b, without using a third temporary variable.
+
+
+# not correct def swap(a, b):
+#    return a, b = a, b
+
+
+a = 10
+b = 20
+
+# their answer:
+a, b = b, a
+print("New a and b:", a, b)
