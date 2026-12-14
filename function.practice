@@ -127,3 +127,23 @@ print(fac(7))
 # Practice Problem: Create a list of 5 fruits.
 # Add a new fruit to the end of the list, then
 # remove the second fruit (at index 1).
+fruits = ["cherry", "apple", "banana", "blueberry", "strawberry"]
+fruits.append("raspberry")
+fruits.remove("apple")
+
+# they used:
+fruits.pop(3)  # they used it for index 3, works the same
+print(fruits)
+
+# Exercise 8. String Reversal
+# Practice Problem: Write a program
+# that takes a string and reverses it
+# (e.g., “Python” becomes “nohtyP”).
+
+word = "Ballet"
+print(word[::-1])
+
+# Exercise 9. Vowel Frequency Counter
+# Practice Problem: Write a program to
+# count the total number of vowels (a, e, i, o, u)
+# present in a given sentence.
