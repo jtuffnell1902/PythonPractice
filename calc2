@@ -1,0 +1,9 @@
+# we know integration is summing tons of small different slices over an
+# interval, so i think i should be able to code a riemann sum
+
+# riemann sum
+def riemann_sum(function, interval):
+    for i in interval:
+        eval(function)
+
+    riemann = sum
